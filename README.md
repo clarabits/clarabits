@@ -1,13 +1,9 @@
 <!-- Ondinha animada no topo -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:FF8C00,100:FFA500&fontAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=FF7F50&fontAlign=50"/>
 
-<!-- Texto de boas-vindas -->
+<!-- Um sloganzinho animado -->
 <div align="center">
-  <samp>
-    <b>
-      Welcome! <br>
-    </b>
-  </samp>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=8B0000&size=24&center=true&width=500&lines=Ol%C3%A1%2C%20meu%20nome%20%C3%A9%20Ana%20Clara%3BBem-vindos%20ao%20meu%20GitHub%21"/>
 </div>
 
 <br>
@@ -15,23 +11,37 @@
 
 <!-- GIF -->
 <div align="center">
+  <img src="./imagens/leafs.gif" width="250"/>
+</div>
+
+<!--
+<div align="center">
   <img src="https://github.com/clarabits/archive_readme/blob/2f51059456bb325aaf72c838973382ce34083091/undefined%20-%20Imgur.gif?raw=true" width="200"/>
 </div>
+-->
 
 <br>
 <br>
 
 <!-- Badge -->
 <div align="center">
-  <img src="https://img.shields.io/badge/Computer_Science_Student-black"/>
-</div>
+  <img src="https://img.shields.io/badge/☕ coffee lover-A0522D"/>
+  <img src="https://img.shields.io/badge/🌎 Sorocaba/Brazil-9ACD32"/>
+  <img src="https://img.shields.io/badge/i like games 🎮 -F5DEB3">
+  <img src="https://img.shields.io/badge/and books 📚 -9370DB">
+</div> 
 
 <br>
 <br>
 
-<!-- Um sloganzinho animado -->
+<!-- Textinho -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=FF8C00&size=24&center=true&width=500&lines=Ol%C3%A1%2C%20meu%20nome%20%C3%A9%20Ana%20Clara%3BBem-vindos%20ao%20meu%20GitHub%21"/>
+  <samp>
+    👩‍💻 Olá! Esse é o espaço clarabits ⭐ <br>
+    🎓 Estudante de Ciência da Computação (UFSCar) | Técnica em Administração <br>
+    🔍 Interesses: Desenvolvimento de Software, Análise de Dados e IA <br>
+    📫 Vamos nos conectar! <br>
+  </samp>
 </div>
 
 <br>
@@ -60,7 +70,7 @@
 <div align="center">
   <samp>
     <b>
-      Contatos: <br>
+      📞 Meus contatos: <br>
     </b>
   </samp>
 </div>
@@ -83,4 +93,4 @@
 <br>
 
 <!-- Ondinha no final -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=5cadc0&height=100&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=4169E1&height=100&section=footer"/>
